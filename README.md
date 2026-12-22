@@ -1,5 +1,5 @@
 # Fallaball - releases
 
-Android preview builds of **Fallaball: Endless Drop** by Nexivologics.
+Downloads for **Fallaball: Endless Drop** by Nexivologics have moved.
 
-Download the latest APK from the [Releases](../../releases/latest) page. Source code is private.
+**[Get the latest version here](https://github.com/ahmedtayyab/Fallaball/releases/latest)**
